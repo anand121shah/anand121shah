@@ -1,71 +1,48 @@
-<div align="center">
+# Anand Shah
 
-# Anand Shah 
+**Data scientist. I start with the decision, then work out the data and the model it needs.**
 
-**Data Scientist / ML Engineer** building calm, reliable systems — and tools that make complexity easier to see.
+Data Scientist at RCG · United States · [anandshah.blog](https://www.anandshah.blog) · [LinkedIn](https://www.linkedin.com/in/anand-shah-data/)
 
-<br/>
+> Model every system, master every constraint, and build for compounding asymmetry.
 
-![Python](https://img.shields.io/badge/Python-1f2937?style=for-the-badge&logo=python&logoColor=ffd43b)
-![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=ffffff)
-![MLOps](https://img.shields.io/badge/MLOps-0f172a?style=for-the-badge&logo=kubernetes&logoColor=ffffff)
-![Local-first](https://img.shields.io/badge/Local--first-0b1220?style=for-the-badge&logo=protondrive&logoColor=ffffff)
+I care as much about choosing the right work as I do about doing it well. I start with what needs to change, then work backward to what we need to know and what we need to build. Sometimes that calls for a model or an experiment. Sometimes the most useful thing is to agree on a definition or fix the data everyone is working from.
 
-<br/>
+## What I work on
 
-<a href="https://anandshah.blog">Website</a> •
-<a href="https://github.com/anand121shah">GitHub</a>
+- **Applied machine learning.** Forecasting, ranking and optimization where they improve a real decision. I start with a baseline and keep only the complexity that is worth maintaining.
+- **Experimentation and statistics.** A/B tests and time-series analysis, with outcomes and guardrails defined up front.
+- **Data foundations.** Python, PySpark and SQL on Azure Databricks, Delta Lake, Unity Catalog and Snowflake, built around clear definitions, tested relationships and visible failures.
+- **LLM and agent workflows.** Classification, extraction from unstructured material, and reusable skills for coding agents, designed so a person can check and correct the output.
 
-</div>
+## Open source
 
----
+| Project | What it does |
+|---|---|
+| [excalidraw-ai-skill](https://github.com/anand121shah/excalidraw-ai-skill) | A skill for GitHub Copilot and Claude agents that draws story-driven diagrams in Excalidraw. It plans the story and the grid first, then draws with the real editor tools instead of injecting JSON. |
+| [CodeAtlas](https://github.com/Time-Open-Source-Foundation/CodeAtlas) | A VS Code extension that turns a codebase into interactive architecture diagrams using local models through Ollama. Your code never leaves your machine. |
+| [Data Control Protocol](https://github.com/anand121shah/data-control-protocol) | An HTTP profile for purpose-bound, field-level data access with signed policies, signed receipts and revocation. Early reference implementation (v0), not for production use. |
+| [RDS](https://github.com/Time-Open-Source-Foundation/RDS) | A Flask app for managing Tableau dashboards, with automated reporting, alerting and AI insights. |
 
-## What I do
+CodeAtlas and RDS live under the [Time Open Source Foundation](https://github.com/Time-Open-Source-Foundation) organization.
 
-- **Machine Learning & MLOps:** evaluation, monitoring, deployment-minded modeling, lifecycle automation  
-- **Data Engineering:** pipelines, warehousing patterns, reproducible data workflows  
-- **Analytics Products:** KPIs, dashboards, decision-ready insights that don’t fall apart in production  
-- **Applied AI Tooling:** useful, maintainable developer experiences (not just demos)
+## Writing
 
----
+I write at [anandshah.blog](https://www.anandshah.blog/blog) about data, decisions and the habits of mind behind good work. A few places to start:
 
-## Highlights
+- **Data and decisions:** [Why Most Data Projects Fail Before They Begin](https://www.anandshah.blog/blog/why-data-projects-fail-before-they-begin) · [How to Turn Data Into Decisions](https://www.anandshah.blog/blog/how-to-turn-data-into-decisions)
+- **Models:** [The Simplicity Principle](https://www.anandshah.blog/blog/the-simplicity-principle) · [Bringing ML to Production](https://www.anandshah.blog/blog/bringing-ml-to-production-what-businesses-overlook)
+- **Markets:** [From Order Flow to Forecasts](https://www.anandshah.blog/blog/from-order-flow-to-forecasts) · [Tracking Sector Rotation](https://www.anandshah.blog/blog/tracking-sector-rotation)
+- **Craft:** [Clarity Is a Skill](https://www.anandshah.blog/blog/clarity-is-a-skill) · [The Difference Between Being Smart and Being Useful](https://www.anandshah.blog/blog/smart-vs-useful)
 
-- Bias toward **simplicity that ships**: fewer moving parts, clearer behavior, easier maintenance  
-- Design for **operability**: observability, versioning, rollback-friendly workflows  
-- Strong foundation in **Python + SQL** with practical systems thinking  
-- Documentation style: **clean, structured, and human-readable**
+## How I work
 
----
+- **Usefulness over complexity.** I'm willing to do hard work to make the result simpler for the people who will use it.
+- **Candor.** I'd rather raise a concern early than let someone make a decision on confidence we haven't earned.
+- **Leave things clearer.** The next person should be able to see why we made a choice, question it and improve on it without needing me in the room.
 
-## Featured open source
+## Get in touch
 
-### 🧭 CodeAtlas — Local AI Architecture Diagrams (VS Code)
-Transform your codebase into interactive architecture diagrams using local AI models.  
-All processing happens locally using **Ollama** — your code never leaves your machine.
-
-➡️ https://github.com/anand121shah/CodeAtlas
-
----
-
-### 📦 RDS — Reports Delivery Service
-A platform designed to automate and manage the distribution of data insights.
-
-➡️ https://github.com/anand121shah/RDS
-
----
-
-## Writing & learning
-
-I write about practical, real-world engineering and ML systems—especially the parts that make things **reliable and explainable**.
-
-📚 https://anandshah.blog
-
----
-
-## Let’s connect
-
-- 🌐 Website: https://anandshah.blog  
-- 🧑‍💻 GitHub: https://github.com/anand121shah  
-
-If something here is useful, a ⭐ on the repos is appreciated.
+- [About me](https://www.anandshah.blog/about) and [LinkedIn](https://www.linkedin.com/in/anand-shah-data/)
+- [Book a consultation](https://www.anandshah.blog/services) for an analytics or data science question. I also keep a limited number of free 30-minute career sessions for people early in analytics and data science.
+- [Join my network](https://www.anandshah.blog/networking) to hear about roles, events and community circles that match your interests.

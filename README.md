@@ -1,6 +1,6 @@
 # Anand Shah
 
-**Data scientist. I start with the decision, then work out the data and the model it needs.**
+**Data scientist. I decide an objective, then work out the data and the model it needs.**
 
 Data Scientist at RCG · United States · [anandshah.blog](https://www.anandshah.blog) · [LinkedIn](https://www.linkedin.com/in/anand-shah-data/)
 
